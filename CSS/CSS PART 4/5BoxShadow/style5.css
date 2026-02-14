@@ -1,0 +1,9 @@
+div {
+    color: red;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px auto;
+    box-shadow: 8px 8px 8px black;
+}

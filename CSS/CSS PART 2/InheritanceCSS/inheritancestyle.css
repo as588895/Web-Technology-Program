@@ -1,0 +1,30 @@
+div{
+    background-color: yellow;
+}
+input{
+    background-color: inherit;
+}
+button{
+    background-color: inherit;
+}
+button{
+    background-color: bisque;
+}
+input[type="text"]{
+    background-color: blanchedalmond;
+    color: red;
+}
+input[type="password"]{
+    background-color: blanchedalmond;
+    color: red;
+}
+button:hover{
+    background-color: red;
+}
+h1{
+    background-color: red;
+    color: white;
+}
+h2{
+    color:orangered;
+}

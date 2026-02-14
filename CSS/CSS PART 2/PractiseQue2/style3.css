@@ -1,0 +1,19 @@
+div.greetDiv .greet{
+    color: green;
+}
+
+.greetDiv p.greet{
+    color:blue;
+}
+
+.greetDiv .greet{
+    color: red;
+}
+h1{
+    background-color: blue !important;
+}
+
+
+/*SELECTOR SPECIFICITY 
+   inline style > id > class > element
+    css depend on the Selector Specificity*/

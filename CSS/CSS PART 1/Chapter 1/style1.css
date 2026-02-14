@@ -1,0 +1,20 @@
+h1{
+    color: blue;
+    background-color: pink;
+}
+h2{
+    color: yellowgreen;
+    background-color: pink;
+}
+h3{
+     color: rgb(109, 10, 201);
+     background-color: pink;
+}
+p{
+    color: red;
+    background-color:pink;
+}
+button{
+    color: greenyellow;
+    background-color: blueviolet;
+}

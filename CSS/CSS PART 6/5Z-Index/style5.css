@@ -1,0 +1,22 @@
+.box {
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: pink;
+}
+
+.one{
+    background-color: aquamarine;
+    position: relative;                 /*static no change */
+    z-index: auto;
+}
+.two {
+    background-color: darksalmon;
+    position: relative;
+   bottom: 50px;
+   z-index: 2;
+}
+   
+   /* z-index: 1/2/3.....(upper)
+      z-index: -1/-2/-3....(lower)
+      z-index: auto(0)  */

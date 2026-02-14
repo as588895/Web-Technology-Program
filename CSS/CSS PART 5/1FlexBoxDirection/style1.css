@@ -1,0 +1,34 @@
+#container {
+    height: 300px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+
+    /*Flexbox Direction*/
+    flex-direction: row; /*row , row-reverse, column, column-reverse*/
+
+    /*Justify Content*/
+    justify-content: flex-start ;  /*flex-start, flex-end, center
+                        space-around, space-between, space-evenly*/
+    
+    /*Flex Wrap*/
+    flex-wrap: wrap;
+
+    /*Align-Items*/
+    align-items: flex-start;   /*flex-start, flex-start, center*/
+}    
+
+h1 {
+    text-align: center;
+    color: rgb(235, 20, 149)
+} 
+
+#container div{
+    height: 50px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}

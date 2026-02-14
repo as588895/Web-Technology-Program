@@ -1,0 +1,36 @@
+h1{
+    text-align:center;
+    color: rgb(233, 9, 166);
+    background-color:lightskyblue;
+    font-weight: 900;
+    text-decoration:double #000 underline;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+h3{
+    text-align:left;
+    color:blueviolet;
+    background-color:#00ff00;
+    text-decoration:rgb(00, 00, 00) dotted overline;
+    font-family:arial;
+    
+}
+h2{
+    text-align:center;
+    color: #0ff;
+    background-color: rgb(169, 10, 127);
+    text-decoration:rgb(238, 72, 11) wavy line-through;
+
+}
+p{
+    color: wheat;
+    background-color: rgb(198, 126, 126);
+    font-weight:400;
+    line: height 1.5;
+    letter-spacing: normal;
+    font-size: 15px;
+}
+a{
+    text-decoration: none;
+    text-decoration: double underline;
+}

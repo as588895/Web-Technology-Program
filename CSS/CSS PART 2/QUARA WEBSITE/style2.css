@@ -1,0 +1,105 @@
+/* not work */
+* {
+    font-family: "Courier New";
+}
+h1,h3 {
+    color: red;
+}
+#login {
+    background-color: white;
+}
+#signup {
+    background-color: red;
+    color: white;
+}
+/* not work */
+.upvote{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* descendent selector */
+/* not work */
+.post a {
+    color: purple;
+    background-color: yellow;
+}
+
+nav ul li {
+    color: hotpink;
+}
+p + h3 {
+    text-decoration: underline;
+}
+
+/* not work */
+.upvote + button {
+    background-color: cornflowerblue; 
+}
+div > input {
+    background-color: darksalmon;
+}
+
+input[type="password"]{
+    color: red;
+}
+input[type="text"]{
+    color: green;
+}
+
+input[type] {
+    background-color: ghostwhite;
+}
+
+/* PSEUDO CLASS */
+#myId p{
+    color: green;
+}
+button:hover{
+    background-color: purple;
+    color: white;
+} 
+h3:hover{
+    text-decoration: overline;
+}
+button:active{
+    background-color: hotpink;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+}
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+
+div:nth-of-type(2n) {
+    background-color: blanchedalmond;
+}
+
+/* PSEUDO ELEMENT */
+h1::first-letter{
+    color:green;
+}
+p::first-line {
+    color: red;
+}
+p:selection {
+    background-color: rgb(199, 192, 58);
+}
+
+/*it's not work beacuse two h3 tag are use 
+but in css 2nd h3 aur working properly*/
+/* h3 last are working
+CASCADING STYLESHEET PROPERTY are use */
+h3{
+    background-color: yellow;
+}
+h3{
+    background-color: blue;
+}
+h3{
+    background-color: rgb(144, 223, 144);
+}
+
